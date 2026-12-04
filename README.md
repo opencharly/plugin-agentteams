@@ -56,7 +56,7 @@ Author the check verb in a plan:
   `schema/agentteams.cue`, `params/cue_types_gen.go`, `cmd/serve/main.go`.
 - `candy/plugin-agentteams/charly.yml` — the `plugin-agentteams:` candy entity.
 - `charly.yml` — the root project manifest (`discover: candy`).
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 
 ## Related
 
